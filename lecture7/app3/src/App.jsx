@@ -1,0 +1,17 @@
+import { useState } from 'react'
+import ThemeContext from "./context/ThemeContext";
+import Header from './components/Header'
+
+function App() {
+  const [theme, setTheme] = useState("light")
+
+  return (
+    <ThemeContext.Provider value={{ theme, setTheme }}>
+      <div>
+        <h1>Current Theme: {theme}</h1>
+      </div>
+    </ThemeContext.Provider>
+  );
+}
+
+export default App
